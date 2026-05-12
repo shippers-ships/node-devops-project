@@ -3,7 +3,7 @@ const app = express();
 const PORT = 3000;
 
 app.get('/', (req, res) => {
-  res.send('Hello Sunandan Ghimire from my DevOps project! 🚀');
+  res.send('Namaste! Sunandan Ghimire here. Welcome to my server! Feel free to explore the API at /api endpoint. Have a great day! 😊');
 });
 
 app.get('/api', (req, res) => {
